@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amadou Kongira | Portfolio</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #121212;
+      --text: #f1f1f1;
+      --accent: #00bcd4;
+      --secondary: #2c2c2c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+    }
+
+    .roles {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      color: #bbb;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    .skills-list span {
+      background: var(--secondary);
+      color: var(--text);
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      margin: 0.3rem;
+      display: inline-block;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      background: #1d1d1d;
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: var(--accent);
+      color: var(--bg);
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    ul li {
+      margin: 0.5rem 0;
+    }
+
+    .project h3 a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .project p {
+      margin: 0.5rem 0 1.5rem;
+      color: #ccc;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, textarea {
+      margin-bottom: 1rem;
+      padding: 0.75rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      background: #2a2a2a;
+      color: var(--text);
+    }
+
+    button[type="submit"] {
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: bold;
+      padding: 0.75rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button[type="submit"]:hover {
+      background: #0097a7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      .skills-list span {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="Profile_photo.jpg" alt="Amadou Kongira" style="width:120px;height:120px;border-radius:50%;margin-bottom:1rem;border:3px solid var(--accent);box-shadow:0 2px 8px #0003;">
+      <h1>Amadou Kongira</h1>
+      <p class="roles">Aspiring Software Developer &bull; Data Analyst &bull; UI/UX Designer &bull; Cloud Security Analyst</p>
+    </div>
+  </header>
+
+  <section class="skills">
+    <div class="container">
+      <h2>Programming Languages</h2>
+      <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Dart</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi! I’m Amadou Kongira, a passionate software developer who loves building functional and beautiful digital experiences. My journey in tech is driven by curiosity, creativity, and a desire to solve real-world problems. I thrive on learning new technologies and collaborating with others to make a positive impact.</p>
+      <hr style="margin:2rem 0;border:0;border-top:1px solid var(--accent);opacity:0.3;">
+    </div>
+  </section>
+
+  <section class="education">
+    <div class="container">
+      <h2>Educational Background</h2>
+      <ul style="margin-bottom:1rem;">
+        <li><strong>Degree:</strong> BSc in Computer Information Systems</li>
+        <li><strong>University:</strong> University of The Gambia</li>
+        <li><strong>Honors:</strong> First Class Honors</li>
+        <li><strong>Relevant Coursework:</strong> Software Engineering, Data Structures, Cloud Security, UI/UX Design</li>
+      </ul>
+      <a href="Amadou_Kongira_CV.pdf" class="btn">Download CV</a>
+      <hr style="margin:2rem 0;border:0;border-top:1px solid var(--accent);opacity:0.3;">
+    </div>
+  </section>
+
+  <section class="interests">
+    <div class="container">
+      <h2>Interests</h2>
+      <ul>
+        <li>Fullstack Web and Mobile Application Development</li>
+        <li>Data Analysis & Visualization</li>
+        <li>Cloud Security & DevSecOps</li>
+        <li>UI/UX Designing</li>
+        <li>Tech for Social Good</li>
+      </ul>
+      <hr style="margin:2rem 0;border:0;border-top:1px solid var(--accent);opacity:0.3;">
+    </div>
+  </section>
+
+  <section class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3><a href="https://github.com/gardash-bey/WEEK1_HTML-Assignment.git" target="_blank">HTML Assignment</a></h3>
+        <ul>
+          <li><strong>Description:</strong> A simple and structured webpage created using HTML to demonstrate foundational markup skills.</li>
+          <li><strong>Role:</strong> Developer</li>
+          <li><strong>Tech Stack:</strong> HTML</li>
+          <li><strong>What I learned:</strong> Semantic HTML, page structure, accessibility basics.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <h3><a href="https://github.com/gardash-bey/PLP_SEE.git" target="_blank">PLP SEE</a></h3>
+        <ul>
+          <li><strong>Description:</strong> A collaborative front-end design for a school examination environment system using HTML and CSS.</li>
+          <li><strong>Role:</strong> Frontend Developer</li>
+          <li><strong>Tech Stack:</strong> HTML, CSS</li>
+          <li><strong>What I learned:</strong> Team collaboration, responsive layouts, UI/UX best practices.</li>
+        </ul>
+      </div>
+      <hr style="margin:2rem 0;border:0;border-top:1px solid var(--accent);opacity:0.3;">
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>I’d love to connect! Feel free to email me at <a href="mailto:kongiraamadoub@gmail.com" class="btn">kongiraamadoub@gmail.com</a> for collaboration, opportunities, or just to say hi.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Amadou Kongira. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
